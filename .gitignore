@@ -1,0 +1,6 @@
+# MetaEditor / local build noise
+VPTC.log
+*.log
+
+# Optional: uncomment to keep compiled EA out of git
+# *.ex5
